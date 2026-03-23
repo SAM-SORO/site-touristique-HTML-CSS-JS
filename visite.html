@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="dictionnaire.js"></script>
+    <link rel="icon" type="image/x-icon" href=" images/icon-site.ico">
+</head>
+<body class="visite-body">
+
+    <header>
+        <div class="logo">
+            <div><a href="site-touristique.html" style="text-decoration:none ; font-size: 20px;">TourismeIvoire</a></div>
+        </div>
+        <div>
+            <ul>
+                <li><a href="accueil.html">ACCUEIL</a></li>
+                <li><a href="site-touristique.html">SITES TOURISTIQUE</a></li>
+                <li><a href="#siteTitle" style="font-weight: 600;" id="visitelLink ">VISITE</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="container-visite">
+                <h2 id="visiteTitle"></h2>
+                <p id="visitePrice"></p>
+                <label for="nbrePerson" id="nbrePlace">Nombre de personnes</label>
+                <input id="nbrePerson" type="number" value="1" min="1">
+                <div class="voirLePrix">
+                    <button onclick="voirPrix()">Voir le prix</button>
+                    <p id="prix" class="prixP"></p>
+                </div>
+            </div>
+            
+        </div>
+    </main>
+    
+    <footer>
+        <div class="left">
+            <p>
+                <img src="images/contact.png" alt="" width="25px" style="margin-right :10px;"> 
+                0646829308/0152999640
+            </p>
+            <p>
+                <img src="images/email.png" alt="" width="25px" style="margin-right :10px;">
+                <a href="https://gmail.com/">nguessanaxel@gmail.com</a>
+            </p>
+        </div>
+        <div class="center">
+            <hr>
+            <p style="margin-left:20%">&copy; Copyright By Soro ,N'Guessan ,Yao Tous Droits reservés</p>
+        </div>
+        <div class="right">
+            <p>
+                <span><img src="images/insta.png" width="30px"></span>
+                <a href="#">Instagram</a>
+            </p>
+            <p>
+                <span><img src="images/twiter.png" width="30px" alt=""></span>
+                <a href="#">Twitter</a>
+            </p>
+            <p>
+                <span><img src="images/facebook.png" width="30px" alt=""></span>
+                <a href="#">Facebook</a>
+            </p>
+            <p> 
+                <span><img src="images/whatsapp.png" width="30px" alt=""></span>
+                <a href="#">Whatsapp</a>
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const imageUrl = urlParams.get("image");
+            const visiteTitle = document.getElementById("visiteTitle");
+            const visitePrice = document.getElementById("visitePrice");
+
+            if (imageUrl) {
+                const details = descriptions[imageUrl];
+                
+                if (details) {
+                    if (details.titre) {
+                        visiteTitle.textContent = details.titre;
+                    }
+                    if (details.prix) {
+                        visitePrice.textContent = "Visite : " + details.prix + " FCFA/personne";
+                    }
+                }
+            }
+        });
+        
+        function voirPrix() {
+            // Ajoutez votre code pour calculer le prix en fonction du nombre de personnes ici
+        }
+        
+        
+        function voirPrix(){
+            // Fonction pour calculer le prix total
+            const nbrePersonne = document.getElementById("nbrePerson").value;
+            const imageUrl = new URLSearchParams(window.location.search).get("image");
+            
+            // Obtenez le prix correspondant à l'image sélectionnée
+            const details = descriptions[imageUrl];
+            
+            if (details && details.prix) {
+                const prixTotal = nbrePersonne * details.prix;
+                document.getElementById("prix").textContent = "Prix total : " + prixTotal + " FCFA";
+            }
+        }
+    </script>
+</body>
+</html>
