@@ -1,82 +1,104 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Description-site touristique</title>
-    <link rel="stylesheet" href="style.css">
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Détails complets sur ce site touristique de Côte d'Ivoire : description, photos, et réservation." />
+    <title>Détails — Tourisme Ivoire</title>
+    <link rel="stylesheet" href="style.css" />
     <script src="dictionnaire.js"></script>
-    <link rel="icon" type="image/x-icon" href=" images/icon-site.ico">
+    <link rel="icon" type="image/x-icon" href="images/icon-site.ico" />
+  </head>
+  <body class="detail-body">
 
-</head>
-<body class="detail-body">
-    <header>
-        <div><a href="site-touristique.html" style="text-decoration:none ; font-size: 20px;">TourismeIvoire</a></div>
-        <div>
-            <ul>
-                <li><a href="accueil.html">ACCUEIL</a></li>
-                <li><a href="site-touristique.html">SITES TOURISTIQUE</a></li>
-                <li><a href="#description" style="font-weight: bold;" id="detailLink">DETAILS</a></li>
-            </ul>
-        </div>
-        
+    <!-- ── HEADER ──────────────────────────── -->
+    <header id="mainHeader">
+      <div class="logo">
+        <a href="accueil.html">
+          <img src="images/logo_site_touristique.png" alt="Tourisme Ivoire" />
+          <span class="logo-text">Tourisme Ivoire</span>
+        </a>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="accueil.html">Accueil</a></li>
+          <li><a href="site-touristique.html">Sites Touristiques</a></li>
+          <li><a href="#description" class="active" id="detailLink">Détails</a></li>
+        </ul>
+      </nav>
     </header>
+
     <main>
-        <div class="container-details">
-            <p class="titre-propos" style="margin: 10px 0; font-size:20px; font-weight:700;" id="propos"></p>
+      <div class="container-details">
 
-            <div class="informations-site">
-                <img id="imageContainer" src="" alt="Image affichée" width="100%" height="500px">
-                <p class="image-desciption" style="line-height:30px" id="description"></p>
-            </div>
-            <div class="titre-photos">
-                <p id="photo" style="margin: 20px 0; font-weight:700"></p> 
-                <hr>
-            </div>
+        <!-- Titre du site -->
+        <p class="titre-propos" id="propos"></p>
 
-            <div id="imagesAssociees"></div>
-            <a href="visite.html" id="visiterSiteLink"><button id="visiterSiteButton"></button></a>
-            
+        <!-- Photo principale -->
+        <div class="informations-site">
+          <img id="imageContainer" src="" alt="Image du site touristique" />
+          <p class="image-desciption" id="description"></p>
         </div>
+
+        <!-- Section photos -->
+        <div class="titre-photos">
+          <p id="photo"></p>
+          <hr />
+        </div>
+
+        <!-- Galerie photos associées -->
+        <div id="imagesAssociees"></div>
+
+        <!-- Bouton Visiter -->
+        <a href="visite.html" id="visiterSiteLink">
+          <button id="visiterSiteButton">🗓️ &nbsp;Réserver une visite</button>
+        </a>
+
+      </div>
     </main>
-   
+
+    <!-- ── FOOTER ──────────────────────────── -->
     <footer>
-        <div class="left">
-            <p>
-                <img src="images/contact.png" alt="" width="25px" style="margin-right :10px;"> 
-                0646829308/0152999640
-            </p>
-            <p>
-                <img src="images/email.png" alt="" width="25px" style="margin-right :10px;">
-                <a href="https://gmail.com/">nguessanaxel@gmail.com</a>
-            </p>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo-text">Tourisme Ivoire</span>
+          <p>Votre portail pour explorer les richesses touristiques de la Côte d'Ivoire. Nature, culture, histoire et gastronomie au rendez-vous.</p>
         </div>
-        <div class="center">
-            <hr>
-            <p style="margin-left:20%">&copy; Copyright By Soro ,N'Guessan ,Yao Tous Droits reservés</p>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <div class="footer-contact-item">
+            <img src="images/contact.png" alt="Téléphone" />
+            <span>0546829308 / 0152999640</span>
+          </div>
+          <div class="footer-contact-item">
+            <img src="images/email.png" alt="Email" />
+            <a href="mailto:samsoro05@gmail.com">samsoro05@gmail.com</a>
+          </div>
         </div>
-        <div class="right">
-            <p>
-                <span><img src="images/insta.png" width="30px"></span>
-                <a href="#">Instagram</a>
-            </p>
-            <p>
-                <span><img src="images/twiter.png" width="30px" alt=""></span>
-                <a href="#">Twitter</a>
-            </p>
-            <p>
-                <span><img src="images/facebook.png" width="30px" alt=""></span>
-                <a href="#">Facebook</a>
-            </p>
-            <p> 
-                <span><img src="images/whatsapp.png" width="30px" alt=""></span>
-                <a href="#">Whatsapp</a>
-            </p>
+        <div class="footer-col">
+          <h4>Réseaux Sociaux</h4>
+          <div class="footer-social">
+            <a href="#" class="social-link"><img src="images/insta.png" alt="Instagram" /> Instagram</a>
+            <a href="https://twitter.com/" class="social-link" target="_blank"><img src="images/twiter.png" alt="Twitter" /> Twitter / X</a>
+            <a href="https://www.facebook.com/" class="social-link" target="_blank"><img src="images/facebook.png" alt="Facebook" /> Facebook</a>
+            <a href="https://www.whatsapp.com/" class="social-link" target="_blank"><img src="images/whatsapp.png" alt="WhatsApp" /> WhatsApp</a>
+          </div>
         </div>
+      </div>
+      <hr class="footer-divider" />
+      <div class="footer-bottom">
+        <span>© 2024 Tourisme Ivoire — Tous droits réservés</span>
+        <span>Réalisé  par <a href="#">Soro et son équipe</a></span>
+      </div>
     </footer>
 
-
-    <!-- Inclure le lien vers le fichier JavaScript externe -->
+    <script>
+      // Header scroll
+      const header = document.getElementById('mainHeader');
+      window.addEventListener('scroll', () => {
+        header.classList.toggle('scrolled', window.scrollY > 40);
+      });
+    </script>
     <script src="script_detail.js"></script>
-</body>
+  </body>
 </html>

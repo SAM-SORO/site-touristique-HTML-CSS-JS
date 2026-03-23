@@ -66,12 +66,24 @@ document.addEventListener("DOMContentLoaded", function() {
                 // Cela crée un élément <img> qui sera utilisé pour afficher chaque image associée.
         
                 imageElement.src = imageSrc;
-                imageElement.width = 250; // je definis la largeur souhaitée
-                imageElement.height = 200; // je definis la hauteur souhaitée
-                imageElement.style.borderRadius = "20px"; // je definis la bordure
-                imageElement.style.marginRight = "20px"; // je definis la bordure
+                imageElement.width = 250; 
+                imageElement.height = 200; 
+                imageElement.style.borderRadius = "20px";
+                imageElement.style.marginRight = "20px";
+                imageElement.style.cursor = "pointer";
+                imageElement.title = "Cliquez pour agrandir";
 
-                //Cela définit l'attribut src de l'élément <img> pour charger l'image à partir de la source spécifiée.
+                // INTERACTIVITÉ : Cliquer pour afficher en grand et défiler vers le haut
+                imageElement.addEventListener("click", function() {
+                    // Animation de transition douce
+                    imageContainer.style.opacity = "0";
+                    setTimeout(() => {
+                        imageContainer.src = imageSrc;
+                        imageContainer.style.opacity = "1";
+                        // Défilement fluide vers le cadre principal
+                        imageContainer.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    }, 250);
+                });
                 
                 imagesAssocieesContainer.appendChild(imageElement);
                 //nous ajoutons l'élément <img> (représentant l'image associée) au conteneur spécifié avec l'ID imagesAssocieesContainer. Cela ajoute chaque image associée au conteneur, de sorte qu'elles seront affichées sur la page.

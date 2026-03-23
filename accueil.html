@@ -1,152 +1,224 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Site touristique</title>
-    <link rel="icon" type="image/x-icon" href=" images/icon-site.ico" >
-</head>
-<body class="body-accueil">
-    <header>
-        <div><a href="site-touristique.html" style="text-decoration:none ; font-size: 20px;">TourismeIvoire</a></div>
-        <div>
-            <ul>
-                <li><a id="acueilLink" href="accueil.html">ACCUEIL</a></li>
-                <li><a href="site-touristique.html">SITES TOURISTIQUE</a></li>
-            </ul>
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Découvrez la Côte d'Ivoire — ses plages, ses forêts, sa culture et ses richesses touristiques." />
+    <title>Tourisme Ivoire — Accueil</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/x-icon" href="images/icon-site.ico" />
+  </head>
+  <body class="body-accueil">
 
-        </div>
+    <!-- ── HEADER ─────────────────────────── -->
+    <header id="mainHeader">
+      <div class="logo">
+        <a href="accueil.html">
+          <img src="images/logo_site_touristique.png" alt="Tourisme Ivoire" />
+          <span class="logo-text">Tourisme Ivoire</span>
+        </a>
+      </div>
+      <nav>
+        <ul>
+          <li><a id="acueilLink" href="accueil.html" class="active">Accueil</a></li>
+          <li><a href="site-touristique.html">Sites Touristiques</a></li>
+        </ul>
+      </nav>
     </header>
+
     <main>
-        <div class="acceuil">
-            <div class="container">
-                <div class="ac-ivoire">
-                    <a href="#" target="_blank">
-                    <img src="images/embleme.png" alt="" height="180px"></a>
-                    <p><span>La Côte d'Ivoire,</span> située en Afrique de l'Ouest, est un pays d'une grande diversité géographique, culturelle et naturelle qui mérite d'être exploré. Avec une superficie de 322 462 km2, ce pays est entouré par le Mali et le Burkina Faso au nord, le Liberia et la Guinée à l'ouest, le Ghana à l'est, et est baigné par les eaux de l'océan Atlantique au sud. on y decouvre different types de tourisme et  de nombreux sites touristique</p>
-                </div>
-                <div class="tou balneaire">
-                    <div>
-                        <p title="le tourisme balneaire" href="#"><img src="images/balneaire.jpg" width="600px" height="400px" alt=""></p>
-                    </div>
-                    <div>
-                        <p>
-                            <span>Le tourisme balnéaire</span> <br>
-                            Si vous cherchez où faire du tourisme balnéaire en Côte d’Ivoire, Assinie, Sassandra, Grand-Bassam, Grand-Béréby et San Pedro sont les destinations touristiques qui vous offriront satisfaction. Selon la région et la période, vous pouvez y pratiquer des activités telles que : baignade, sport nautique, surf, voile ou kitesurf. Laissez-vous emporter plages de sable fin et les espaces spécialement aménagés pour sortir du stress et apprécier les beaux paysages de la côte maritime ivoirienne.</p>
-                    </div>
-                </div>  
 
-                <div class="tou religieux">
-                    <div>
-                        <p title="le tourisme religieux" href="#"><img  src="images/basiliquey.jpg" width="600px" height="400px" alt=""></p>
-                    </div>
-                    
-                    <p>
-                        <span>Le tourisme religieux</span><br>
-                        Ce type de tourisme en Côte d’ivoire est très fréquent. Si vous avez prévu de visiter le pays pour des raisons spirituelles, voici quelques édifices et lieux saints intéressants : La Grande Mosquée de Bouaké, La Basilique Notre Dame de Yamoussoukro, La Cathédrale Saint-Paul d’Abidjan, Le Complexe Catholique de Grand-Bassam au quartier France, Le Sanctuaire Marial d’Abidjan
-                    </p>
-                </div>
-                <div class="tou vert">
-                    <div>
-                        <p title="l'ecotourisme" href="#"><img src="images/ecotourism.jpeg" width="600px" height="400px" alt=""></p>
-                    </div>
-                    <div>
-                        <p><span>Le tourisme vert ou écotourisme </span><br>Certaines villes de Côte d’Ivoire favorisent le contact avec la nature avec ses paysages magnifiques et ses trésors sauvages. Un paradis pour faire du safari par exemple. Pour faire de l’écotourisme, nous vous proposons les villes de Taï, Jacqueville et Grand-Béréby. Vous pourrez visiter le Parc National de Taï, l’écomusée de Taï, la forêt primaire et sauvage. <br> Pour profiter de ce type de tourisme durbale en Côte d’Ivoire, vous pourrez également faire une excursion ethnobotanique et vous promener jusqu’au fleuve Cavaly. Découvrir les chimpanzés de Grand Béréby et les singes de la forêt Néro. <br> Finissez votre exploration avec la riche mangrove de la rivière Néro.</p>
-                    </div>
-                </div>
-                    
-                    
+      <!-- ── HERO ───────────────────────────── -->
+      <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <h1>
+            Découvrez la <span class="accent">beauté</span><br />
+            de la Perle de l'Afrique
+          </h1>
+          <p class="hero-sub">
+            De ses côtes baignées de soleil à ses forêts primaires, la Côte d'Ivoire vous invite à une aventure unique entre nature, culture et spiritualité.
+          </p>
+          <div class="hero-actions">
+            <a href="site-touristique.html" class="btn-primary">Explorer les sites</a>
+            <a href="#decouvrir" class="btn-secondary">En savoir plus</a>
+          </div>
+        </div>
+        <div class="scroll-hint">
+          <span>↓</span>
+          <span>Défiler</span>
+        </div>
+      </section>
 
-                <div class="tou affaire">
-                    <div>
-                        <p title="le tourisme d'affaires " href="#"><img src="images/affaire.jpg" width="600px" height="400px" alt=""></p>
-                    </div>
-                    <div>
-                        <p>
-                            <span>Le tourisme d’affaires</span> <br>
-                            Abidjan et Yamoussoukro demeurent des villes très connues et fréquentées par les hommes d’affaires pour leurs infrastructures hôtelières. Nous vous proposons ici quelques sites qui offrent des salles de conférences et de réunion. Ces derniers favorisent ce type de tourisme en Côte d’ivoire et créent de grandes occasions de faire des affaires. <br>
-                            L’Hôtel Pullman situé à la Rue Abdoulaye Fadiga ; Tel : +225 20 30 20 20 <br>
-                            Le Bushman Café disponible au +225 59 49 66 51 <br>
-                            Le Radisson Blue Abidjan Airport localisé à Abidjan-Port Bouet au niveau du Boulevard ; Tel : +225 21 22 20 00
-                            Le Saakan situé à l’Avenue Chardy ; Tel : +225 20 32 13 58
-                            Le Seen situé à la Rue Colomb/ Avenue Lamblin ; Tel : +225 20 00 67 00
-                            La Taverne Romaine située au Boulevard Lagunaire ; Tel : +225 20 21 89 51 <br>
-                        </p>
-                    </div>
-                </div>
+      <!-- ── INTRO CÔTE D'IVOIRE ─────────────── -->
+      <section class="section-intro reveal" id="decouvrir">
+        <div class="intro-emblem">
+          <img src="images/embleme.png" alt="Emblème Côte d'Ivoire" />
+        </div>
+        <div class="intro-text">
+          <h2>La <span>Côte d'Ivoire</span>, un joyau d'Afrique de l'Ouest</h2>
+          <p>
+            Avec une superficie de 322 462 km², la Côte d'Ivoire est entourée par le Mali et le Burkina Faso au nord, le Libéria et la Guinée à l'ouest, le Ghana à l'est, et baignée par les eaux de l'océan Atlantique au sud. Ce pays aux mille visages vous réserve des découvertes exceptionnelles à travers ses nombreux types de tourisme.
+          </p>
+        </div>
+      </section>
 
-                <div class="tou culturel">
-                    <div>
-                        <p title="Le tourisme culturel" href="#">
-                            <img src="images/culturel.jpg" alt="" width="600px" height="400px">
-                        </p>
-                    </div>
-                    <div>
-                        <p>
-                            <span>Le tourisme culturel en Côte </span> <br>d'Ivoire offre une immersion au cœur des traditions, des coutumes et de l'art local. Vous pouvez visiter des artisans sculpteurs, explorer des sites historiques comme la Maison Pierre Messmer et le Lac aux Crocodiles, découvrir l'architecture traditionnelle des cases Dan, assister à des danses traditionnelles à Man, visiter des cours royales à Abengourou, explorer le Monastère des Komians, et apprécier les expositions d'art au musée Charles Bieth. Les danses Kinyankpli, l'Abodan et le Kètè à Indénié-Djuablin sont également incontournables pour une immersion culturelle complète en Côte d'Ivoire.
-                        </p>
-                    </div>
-                                          
-                    
-                </div>
+      <!-- ── TYPES DE TOURISME ───────────────── -->
+      <section class="tourisme-section" id="tourisme">
+        <div class="section-header reveal">
+          <h2>Les types de tourisme</h2>
+          <p>De la côte aux savanes, la Côte d'Ivoire offre une palette d'expériences inoubliables.</p>
+        </div>
 
-                <div class="tou gastronomique">
-                    <div>
-                        <p title="Le tourisme gastronomique" href="#gastro">
-                        <img src="images/gastronomique.jpg" alt="" width="600px" height="400px" ></p>
-                    </div>
-                    <div>
-                        <p>
-                            <span id="gastro"> Le tourisme gastronomique </span> <br>
-                            La gastronomie ivoirienne en attire plus d’un. Plusieurs touristes viennent expérimenter la cuisine ivoirienne avec pour but de goûter aux mets savoureux propres à ce pays. Voici le top 5 des plats ivoiriens que vous ne devez pas louper.
-                            le garba, Le poisson sauce claire, Le foutu banane, L’alloco, L’akpessi d’igname, L’attiéké, Le kedjenou de poulet, Le placali, Le poulet braisé, Le sokossoko de bœuf
-                        </p>
-                    </div>
-                </div>
-                    
+        <div class="tourisme-cards">
+
+          <!-- Balnéaire -->
+          <div class="tourisme-card reveal">
+            <div class="card-img">
+              <img src="images/balneaire.jpg" alt="Tourisme balnéaire" loading="lazy" />
             </div>
-        </div>
+            <div class="card-body">
+              <div class="card-icon">🏖️</div>
+              <h3>Le Tourisme Balnéaire</h3>
+              <p>Assinie, Sassandra, Grand-Bassam, Grand-Béréby et San Pedro vous ouvrent leurs plages de sable fin pour la baignade, le surf, la voile et le kitesurf. Un espace de liberté face à l'océan Atlantique.</p>
+            </div>
+          </div>
+
+          <!-- Religieux -->
+          <div class="tourisme-card reveal reveal-delay-1">
+            <div class="card-img">
+              <img src="images/basiliquey.jpg" alt="Tourisme religieux" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <div class="card-icon">⛪</div>
+              <h3>Le Tourisme Religieux</h3>
+              <p>La Grande Mosquée de Bouaké, la Basilique Notre-Dame de Yamoussoukro, la Cathédrale Saint-Paul d'Abidjan… autant de lieux saints qui témoignent de la richesse spirituelle ivoirienne.</p>
+            </div>
+          </div>
+
+          <!-- Écotourisme -->
+          <div class="tourisme-card reveal reveal-delay-2">
+            <div class="card-img">
+              <img src="images/ecotourism.jpeg" alt="Écotourisme" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <div class="card-icon">🌿</div>
+              <h3>Le Tourisme Vert & Écotourisme</h3>
+              <p>Taï, Jacqueville et Grand-Béréby : des destinations pour explorer le Parc National de Taï, découvrir les chimpanzés, et s'immerger dans la mangrove de la rivière Néro. La nature à l'état pur.</p>
+            </div>
+          </div>
+
+          <!-- Affaires -->
+          <div class="tourisme-card reveal reveal-delay-3">
+            <div class="card-img">
+              <img src="images/affaire.jpg" alt="Tourisme d'affaires" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <div class="card-icon">💼</div>
+              <h3>Le Tourisme d'Affaires</h3>
+              <p>Abidjan et Yamoussoukro accueillent les hommes d'affaires dans des infrastructures hôtelières de prestige : Hôtel Pullman, Radisson Blu, Le Saakan… Des espaces pensés pour les rencontres professionnelles.</p>
+            </div>
+          </div>
+
+          <!-- Culturel -->
+          <div class="tourisme-card reveal">
+            <div class="card-img">
+              <img src="images/culturel.jpg" alt="Tourisme culturel" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <div class="card-icon">🎭</div>
+              <h3>Le Tourisme Culturel</h3>
+              <p>Artisans sculpteurs, cases Dan de Man, cours royales d'Abengourou, danses Kinyankpli et Abodan… La Côte d'Ivoire offre une immersion totale dans ses traditions vivantes et son art unique.</p>
+            </div>
+          </div>
+
+          <!-- Gastronomique -->
+          <div class="tourisme-card reveal reveal-delay-1">
+            <div class="card-img">
+              <img src="images/gastronomique.jpg" alt="Tourisme gastronomique" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <div class="card-icon">🍽️</div>
+              <h3>Le Tourisme Gastronomique</h3>
+              <p>Garba, attiéké, kedjenou de poulet, alloco, foutu banane… Les saveurs ivoiriennes font voyager les papilles. Une cuisine authentique qui attire des visiteurs du monde entier.</p>
+            </div>
+          </div>
+
+        </div><!-- /tourisme-cards -->
+      </section>
+
     </main>
+
+    <!-- ── FOOTER ─────────────────────────── -->
     <footer>
-        <div class="left">
-            <p>
-                <img src="images/contact.png" alt="" width="25px" style="margin-right :10px;"> 
-                0646829308/0152999640
-            </p>
-            <p>
-                <img src="images/email.png" alt="" width="25px" style="margin-right :10px;">
-                <a href="https://gmail.com/">nguessanaxel@gmail.com</a>
-            </p>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo-text">Tourisme Ivoire</span>
+          <p>Votre portail pour explorer les richesses touristiques de la Côte d'Ivoire. Nature, culture, histoire et gastronomie au rendez-vous.</p>
         </div>
-        <div class="center">
-            <hr>
-            <p style="margin-left:20%">&copy; Copyright Tous Droits reservés</p>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <div class="footer-contact-item">
+            <img src="images/contact.png" alt="Téléphone" />
+            <span>0546829308 / 0152999640</span>
+          </div>
+          <div class="footer-contact-item">
+            <img src="images/email.png" alt="Email" />
+            <a href="mailto:samsoro05@gmail.com">samsoro05@gmail.com</a>
+          </div>
         </div>
-        <div class="right">
-            <p>
-                <span><img src="images/insta.png" width="30px"></span>
-                <a href="#">Instagram</a>
-            </p>
-            <p>
-                <span><img src="images/twiter.png" width="30px" alt=""></span>
-                <a href="https://twitter.com/">Twitter</a>
-            </p>
-            <p>
-                <span><img src="images/facebook.png" width="30px" alt=""></span>
-                <a href="https://www.facebook.com/">Facebook</a>
-            </p>
-            <p> 
-                <span><img src="images/whatsapp.png" width="30px" alt=""></span>
-                <a href="https://www.whatsapp.com/">Whatsapp</a>
-            </p>
+        <div class="footer-col">
+          <h4>Réseaux Sociaux</h4>
+          <div class="footer-social">
+            <a href="#" class="social-link">
+              <img src="images/insta.png" alt="Instagram" />
+              Instagram
+            </a>
+            <a href="https://twitter.com/" class="social-link" target="_blank">
+              <img src="images/twiter.png" alt="Twitter" />
+              Twitter / X
+            </a>
+            <a href="https://www.facebook.com/" class="social-link" target="_blank">
+              <img src="images/facebook.png" alt="Facebook" />
+              Facebook
+            </a>
+            <a href="https://www.whatsapp.com/" class="social-link" target="_blank">
+              <img src="images/whatsapp.png" alt="WhatsApp" />
+              WhatsApp
+            </a>
+          </div>
         </div>
+      </div>
+      <hr class="footer-divider" />
+      <div class="footer-bottom">
+        <span>© 2024 Tourisme Ivoire — Tous droits réservés</span>
+        <span>Réalisé  par <a href="#">Soro et son équipe</a></span>
+      </div>
     </footer>
 
     <script>
-        document.getElementById("acueilLink").style.fontWeight="bold"
-    </script>
-</body>
+      // ── Header scroll effect
+      const header = document.getElementById('mainHeader');
+      window.addEventListener('scroll', () => {
+        header.classList.toggle('scrolled', window.scrollY > 40);
+      });
 
+      // ── Scroll reveal (Intersection Observer)
+      const reveals = document.querySelectorAll('.reveal, .tourisme-card');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry, i) => {
+          if (entry.isIntersecting) {
+            setTimeout(() => {
+              entry.target.classList.add('visible');
+            }, i * 80);
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+
+      reveals.forEach(el => observer.observe(el));
+    </script>
+  </body>
 </html>
